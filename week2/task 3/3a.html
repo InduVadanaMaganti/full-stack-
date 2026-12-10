@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Semantic Elements Demo</title>
+</head>
+<body>
+
+  <header>
+    <h1>Tech &amp; Robotics Lab Journal</h1>
+    <p>Exploring web standards, simulations, and software engineering</p>
+  </header>
+
+  <nav>
+    <a href="#overview">Overview</a> |
+    <a href="#article-section">Featured Article</a> |
+    <a href="#notes">Quick Notes</a>
+  </nav>
+
+  <main>
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        HTML5 introduces semantic tags that clearly describe the role of each part of a page,
+        alongside generic containers like <div> and <span> for grouping content.
+      </p>
+    </section>
+
+    <section id="article-section">
+      <article>
+        <h2>Autonomous Simulation Notes</h2>
+        <p>
+          Testing perception pipelines in virtual environments helps iterate quickly on
+          <span style="font-weight: bold;">vision and navigation</span> logic before deploying elsewhere.
+        </p>
+
+        <figure>
+          <img src="sample.jpg" alt="Simulation preview" width="220" height="140">
+          <figcaption>Figure 1: Sample visual preview used in the lab workspace.</figcaption>
+        </figure>
+
+        <div style="border: 1px solid #ccc; padding: 8px; margin-top: 10px;">
+          <p><strong>Key Takeaway:</strong> Keep layout structure clean and readable.</p>
+        </div>
+      </article>
+    </section>
+
+    <aside id="notes">
+      <h3>Related Topics</h3>
+      <ul>
+        <li>Semantic HTML5 Landmarks</li>
+        <li>Accessible Media Elements</li>
+        <li>Clean Document Structure</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HTML5 Lab Practice. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
