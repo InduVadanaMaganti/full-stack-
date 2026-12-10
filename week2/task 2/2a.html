@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working of HTML Tables</title>
+</head>
+<body>
+
+  <h1>Demonstrating HTML Tables</h1>
+
+  <!-- Table 1: Basic Table with border -->
+  <h2>1. Basic Table (with border attribute)</h2>
+  <table border="1">
+    <tr>
+      <th>Roll No</th>
+      <th>Student Name</th>
+      <th>Branch</th>
+    </tr>
+    <tr>
+      <td>101</td>
+      <td>Ananya</td>
+      <td>CSE</td>
+    </tr>
+    <tr>
+      <td>102</td>
+      <td>Karthik</td>
+      <td>ECE</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Table 2: Merging Columns using colspan -->
+  <h2>2. Table with colspan (Merging Columns)</h2>
+  <table border="2">
+    <tr>
+      <th>Course</th>
+      <th colspan="2">Exam Scores</th>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>Midterm: 42</td>
+      <td>Final: 48</td>
+    </tr>
+    <tr>
+      <td>DBMS</td>
+      <td colspan="2">Total Score: 86 / 100</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Table 3: Merging Rows using rowspan -->
+  <h2>3. Table with rowspan (Merging Rows)</h2>
+  <table border="1">
+    <tr>
+      <th>Team</th>
+      <th>Member</th>
+      <th>Role</th>
+    </tr>
+    <tr>
+      <td rowspan="2">Team Alpha</td>
+      <td>Meera</td>
+      <td>Frontend</td>
+    </tr>
+    <tr>
+      <td>Vikram</td>
+      <td>Backend</td>
+    </tr>
+    <tr>
+      <td>Team Beta</td>
+      <td>Riya</td>
+      <td>Tester</td>
+    </tr>
+  </table>
+
+</body>
+</html>
